@@ -1,0 +1,111 @@
+symbol,stage,detail
+AARTIPHARM,S1_base_short,base 1d — rolling high
+ABDL,S1_red_close,-2.35% on the day
+ACUTAAS,S1_red_close,-0.24% on the day
+ADROITINFO,S0_series,BE
+AETHER,S1_red_close,-2.98% on the day
+AIRPRO,S0_series,ST
+ANTHEM,S1_base_short,base 3d — rolling high
+APOLLOHOSP,S1_red_close,-1.10% on the day
+ASPIRE,S0_series,ST
+AUROPHARMA,S1_base_short,base 1d — rolling high
+AVTNPL,S1_base_short,base 1d — rolling high
+BIKEWO,S0_series,ST
+BLSPOLY,S1_off_high,closed 3.9% off day high
+CRAFTSMAN,S1_red_close,-1.49% on the day
+CUPID,S1_base_short,base 2d — rolling high
+DIVISLAB,S1_base_short,base 1d — rolling high
+DSKULKARNI,S0_series,BE
+EASTSILK,S0_series,BE
+FINEORG,S1_base_short,base 1d — rolling high
+GCSL,S1_base_short,base 1d — rolling high
+GFLLIMITED,S1_red_close,-0.23% on the day
+GLENMARK,S1_base_short,base 1d — rolling high
+GROWWLIQID,S0_fund,ETF/index fund
+HALDER,S1_base_short,base 1d — rolling high
+HALEOSLABS,S1_red_close,-9.19% on the day
+HEALTHCARE,S0_fund,ETF/index fund
+HEALTHIETF,S0_fund,ETF/index fund
+HEALTHY,S0_fund,ETF/index fund
+HILINFRA,S0_series,BE
+HONASA,S1_base_short,base 9d — rolling high
+HPTL,S0_series,ST
+ICIL,S1_base_short,base 1d — rolling high
+IGIL,S1_base_short,base 1d — rolling high
+INOXINDIA,S1_off_high,closed 3.7% off day high
+ISFT,S0_series,BE
+KKJEWELS,S0_series,ST
+KOPRAN,S1_base_short,base 9d — rolling high
+KOTAKBANK,S1_base_short,base 3d — rolling high
+KRISHNADEF,S1_off_high,closed 6.8% off day high
+MANKIND,S1_base_short,base 1d — rolling high
+MANOMAY,S1_base_short,base 8d — rolling high
+MARSONS,S1_off_high,closed 5.4% off day high
+MAXENGS,S0_series,SM
+MCX,S1_base_short,base 4d — rolling high
+METROPOLIS,S1_red_close,-1.51% on the day
+MOHEALTH,S0_fund,ETF/index fund
+MOMSBELIEF,S1_red_close,-0.44% on the day
+NDLVENTURE,S1_off_high,closed 6.3% off day high
+NECCLTD,S1_base_short,base 1d — rolling high
+NELCAST,S1_off_high,closed 8.2% off day high
+NINSYS,S1_base_short,base 1d — rolling high
+PARAGMILK,S1_base_short,base 1d — rolling high
+PARAS,S1_off_high,closed 6.3% off day high
+PHARMABEES,S0_fund,ETF/index fund
+PTCIL,S1_base_short,base 1d — rolling high
+PVTBANKADD,S0_fund,ETF/index fund
+RATNAVEER,S1_base_short,base 1d — rolling high
+RFBL,S0_series,ST
+RUBICON,S1_base_short,base 2d — rolling high
+SANSERA,S1_base_short,base 1d — rolling high
+SBIDEFETF,S0_fund,ETF/index fund
+SHADOWFAX,S1_red_close,-1.27% on the day
+SHETHJI,S0_series,SM
+SPCON,S0_series,ST
+STYLEBAAZA,S1_base_short,base 1d — rolling high
+SUDEEPPHRM,S1_base_short,base 1d — rolling high
+SUNREST,S0_series,SM
+SYNCOMF,S1_base_short,base 2d — rolling high
+TCPLPACK,S1_off_high,closed 3.7% off day high
+TEAMTECH,S0_series,SM
+UTTAMSUGAR,S1_base_short,base 4d — rolling high
+VEEFIN,S1_base_short,base 2d — rolling high
+MCCHRLS-B,S1_red_close,-2.53% on the day
+MIDCAPBETA,S0_fund,ETF/index fund
+MOL,S1_off_high,closed 5.3% off day high
+COFFEEDAY,S1_off_high,closed 7.6% off day high
+PVTBANK,S0_fund,ETF/index fund
+QUICKHEAL,S1_off_high,closed 3.9% off day high
+KSHINTL,S1_off_high,closed 4.9% off day high
+STUDDS,S1_off_high,closed 4.4% off day high
+CARRARO,S1_off_high,closed 5.6% off day high
+PSUBANK,S0_fund,ETF/index fund
+ASIANTILES,S1_red_close,-1.72% on the day
+PSUBANKADD,S0_fund,ETF/index fund
+VCL,S1_red_close,-4.62% on the day
+VAISHALI,S1_off_high,closed 4.9% off day high
+AEROPLANE,S2_data,DATA UNAVAILABLE (167 bars)
+TRITONV,S2_data,DATA UNAVAILABLE (74 bars)
+CORONA,S2_data,DATA UNAVAILABLE (240 bars)
+EPACKPEB,S2_no_new_high,day high 212.28 < 52w high 332.00
+IVALUE,S2_no_new_high,day high 238.45 < 52w high 321.45
+SAKSOFT,S2_no_new_high,day high 141.27 < 52w high 217.33
+INDOCO,S2_no_new_high,day high 243.70 < 52w high 287.80
+TINNARUBR,S2_no_new_high,day high 910.95 < 52w high 1322.00
+INDIGOPNTS,S2_no_new_high,day high 1118.00 < 52w high 1323.45
+BEEKAY,S2_data,DATA UNAVAILABLE (74 bars)
+REFEX,S2_no_new_high,day high 209.70 < 52w high 371.40
+SRGHFL,S0_turnover,Rs 0.9 cr
+SWANCORP,S2_no_new_high,day high 238.30 < 52w high 493.60
+TRU,S0_turnover,Rs 0.7 cr
+ORCHASP,S0_turnover,Rs 0.2 cr
+OLAELEC,S2_no_new_high,day high 34.60 < 52w high 49.05
+SOMATEX,S0_turnover,Rs 0.5 cr
+EMUDHRA,S2_no_new_high,day high 442.65 < 52w high 681.60
+TRIVENI,S2_no_new_high,day high 271.74 < 52w high 490.10
+GOYALALUM,S0_turnover,Rs 4.1 cr
+PCJEWELLER,S2_no_new_high,day high 15.39 < 52w high 20.10
+WPIL,S2_data,DATA UNAVAILABLE (74 bars)
+RAMANEWS,S0_turnover,Rs 0.2 cr
+PRECWIRE,S2_no_new_high,day high 419.25 < 52w high 524.90

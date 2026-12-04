@@ -1,3 +1,4 @@
 symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
-TIMETECHNO,Time Technoplast Limited,CONFIRMED,214.26,208.56,4.1,2026-07-29,1.5,0.75,14.8,29.3,1.74,150.2,52w_high,False,False,True,4,
-THOMASCOTT,Thomas Scott (India) Limited,CONFIRMED,403.35,358.95,3.7,2026-08-10,4.8,0.91,34.5,39.7,0.39,51.6,52w_high+price_gainer,False,False,True,3,
+MAGADSUGAR,Magadh Sugar & Energy Limited,CONFIRMED,630.0,602.15,3.4,2026-08-24,3.3,0.87,20.0,23.3,2.15,14.1,52w_high,True,True,True,4,
+PETRONET,Petronet LNG Limited,CONFIRMED,345.0,329.15,0.7,2026-11-12,1.6,1.0,18.5,4.5,0.0,149.2,52w_high,True,True,True,3,
+GROWW,Billionbrains Garage Ventures Limited,CONFIRMED,240.76,224.95,0.6,2026-11-17,1.5,0.93,21.6,8.0,0.67,1544.8,52w_high,True,True,True,3,

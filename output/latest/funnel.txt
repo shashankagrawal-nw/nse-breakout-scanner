@@ -1,4 +1,4 @@
-candidates 119
-prescreen survivors 27
-confirmed 2 | watch 1 | rejected 116
-reject reasons: S1_base_short=25, S1_off_high=23, S1_red_close=18, S0_series=17, S0_fund=15, S2_no_new_high=5, S0_turnover=5, S2_data=3
+candidates 120
+prescreen survivors 34
+confirmed 3 | watch 2 | rejected 115
+reject reasons: S1_base_short=30, S0_series=16, S1_off_high=15, S1_red_close=13, S2_no_new_high=13, S0_fund=12, S0_turnover=6, S2_data=5
