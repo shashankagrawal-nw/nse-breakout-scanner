@@ -13,72 +13,30 @@ You are a sceptical equity technical analyst writing an internal breakout note o
 ---
 
 Funnel summary:
-candidates 87
+candidates 113
 prescreen survivors 27
-confirmed 3 | watch 0 | rejected 84
-reject reasons: S1_base_short=17, S0_series=16, S1_red_close=11, S0_fund=11, S1_off_high=11, S0_turnover=9, S2_data=4, S2_no_new_high=4
+confirmed 1 | watch 0 | rejected 112
+reject reasons: S1_base_short=28, S0_series=22, S0_fund=15, S1_off_high=11, S1_red_close=10, S2_no_new_high=8, S0_turnover=8, S2_data=7
 
 Classified names (JSON):
 [
  {
-  "symbol": "BANCOINDIA",
-  "name": "Banco Products (I) Limited",
-  "bucket": "CONFIRMED",
-  "close": 793.95,
-  "breakout_level": 710.65,
-  "base_months": 0.7,
-  "base_start": "2026-11-19",
-  "vol_x_10wk": 9.0,
-  "weekly_close_pos": 0.96,
-  "ext_vs_10m_ma_pct": 24.4,
-  "base_drawdown_pct": 7.6,
-  "off_high_pct": 0.63,
-  "turnover_cr": 753.6,
-  "sources": "52w_high+price_gainer+volume_gainer",
-  "weekly_candle_final": true,
-  "spliced_today": false,
-  "s3_pass": true,
-  "s4_score": 3,
-  "s3_fail": null
- },
- {
-  "symbol": "HIKAL",
-  "name": "Hikal Limited",
-  "bucket": "CONFIRMED",
-  "close": 264.47,
-  "breakout_level": 252.71,
-  "base_months": 12.0,
-  "base_start": "2025-12-10",
-  "vol_x_10wk": 7.2,
-  "weekly_close_pos": 0.95,
-  "ext_vs_10m_ma_pct": 26.5,
-  "base_drawdown_pct": 43.7,
-  "off_high_pct": 1.01,
-  "turnover_cr": 322.1,
-  "sources": "52w_high+price_gainer+volume_gainer",
-  "weekly_candle_final": true,
-  "spliced_today": false,
-  "s3_pass": true,
-  "s4_score": 3,
-  "s3_fail": null
- },
- {
   "symbol": "JUBLPHARMA",
   "name": "Jubilant Pharmova Limited",
   "bucket": "CONFIRMED",
-  "close": 1117.15,
+  "close": 1120.0,
   "breakout_level": 1087.1,
   "base_months": 11.1,
   "base_start": "2026-01-07",
-  "vol_x_10wk": 2.3,
-  "weekly_close_pos": 0.98,
-  "ext_vs_10m_ma_pct": 17.1,
+  "vol_x_10wk": 3.4,
+  "weekly_close_pos": 0.85,
+  "ext_vs_10m_ma_pct": 17.4,
   "base_drawdown_pct": 29.0,
-  "off_high_pct": 0.09,
-  "turnover_cr": 46.4,
+  "off_high_pct": 2.6,
+  "turnover_cr": 153.5,
   "sources": "52w_high",
   "weekly_candle_final": true,
-  "spliced_today": false,
+  "spliced_today": true,
   "s3_pass": true,
   "s4_score": 4,
   "s3_fail": null

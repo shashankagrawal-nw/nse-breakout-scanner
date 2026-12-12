@@ -1,4 +1,2 @@
 symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
-HIKAL,Hikal Limited,CONFIRMED,264.47,252.71,12.0,2025-12-10,7.2,0.95,26.5,43.7,1.01,322.1,52w_high+price_gainer+volume_gainer,True,False,True,3,
-JUBLPHARMA,Jubilant Pharmova Limited,CONFIRMED,1117.15,1087.1,11.1,2026-01-07,2.3,0.98,17.1,29.0,0.09,46.4,52w_high,True,False,True,4,
-BANCOINDIA,Banco Products (I) Limited,CONFIRMED,793.95,710.65,0.7,2026-11-19,9.0,0.96,24.4,7.6,0.63,753.6,52w_high+price_gainer+volume_gainer,True,False,True,3,
+JUBLPHARMA,Jubilant Pharmova Limited,CONFIRMED,1120.0,1087.1,11.1,2026-01-07,3.4,0.85,17.4,29.0,2.6,153.5,52w_high,True,True,True,4,
