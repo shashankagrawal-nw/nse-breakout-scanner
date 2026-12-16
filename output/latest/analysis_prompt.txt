@@ -13,28 +13,49 @@ You are a sceptical equity technical analyst writing an internal breakout note o
 ---
 
 Funnel summary:
-candidates 133
-prescreen survivors 33
-confirmed 0 | watch 1 | rejected 132
-reject reasons: S1_base_short=30, S1_red_close=20, S0_series=20, S1_off_high=20, S0_fund=15, S2_data=9, S2_no_new_high=7, S0_turnover=6
+candidates 99
+prescreen survivors 32
+confirmed 1 | watch 1 | rejected 97
+reject reasons: S0_series=17, S1_red_close=17, S1_base_short=15, S1_off_high=11, S0_fund=11, S2_data=9, S0_turnover=7, S2_no_new_high=6
 
 Classified names (JSON):
 [
  {
-  "symbol": "GALAPREC",
-  "name": "Gala Precision Engineering Limited",
-  "bucket": "WATCH",
-  "close": 1389.8,
-  "breakout_level": 1240.1,
-  "base_months": 1.1,
-  "base_start": "2026-11-11",
-  "vol_x_10wk": 26.9,
-  "weekly_close_pos": 0.82,
-  "ext_vs_10m_ma_pct": 34.3,
-  "base_drawdown_pct": 18.9,
-  "off_high_pct": 0.1,
-  "turnover_cr": 729.8,
+  "symbol": "BAJAJHCARE",
+  "name": "Bajaj Healthcare Limited",
+  "bucket": "CONFIRMED",
+  "close": 456.1,
+  "breakout_level": 420.0,
+  "base_months": 11.7,
+  "base_start": "2025-12-24",
+  "vol_x_10wk": 43.3,
+  "weekly_close_pos": 0.91,
+  "ext_vs_10m_ma_pct": 35.2,
+  "base_drawdown_pct": 37.4,
+  "off_high_pct": 2.5,
+  "turnover_cr": 588.0,
   "sources": "52w_high+price_gainer+volume_gainer",
+  "weekly_candle_final": false,
+  "spliced_today": false,
+  "s3_pass": true,
+  "s4_score": 3,
+  "s3_fail": null
+ },
+ {
+  "symbol": "QUICKHEAL",
+  "name": "Quick Heal Technologies Limited",
+  "bucket": "WATCH",
+  "close": 286.49,
+  "breakout_level": 273.75,
+  "base_months": 12.0,
+  "base_start": "2025-12-15",
+  "vol_x_10wk": 1.7,
+  "weekly_close_pos": 0.91,
+  "ext_vs_10m_ma_pct": 71.9,
+  "base_drawdown_pct": 56.3,
+  "off_high_pct": 2.21,
+  "turnover_cr": 446.3,
+  "sources": "52w_high",
   "weekly_candle_final": false,
   "spliced_today": false,
   "s3_pass": true,

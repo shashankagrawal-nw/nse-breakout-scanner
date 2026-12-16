@@ -1,0 +1,94 @@
+symbol,stage,detail
+ACOL,S0_series,ST
+ADROITINFO,S0_series,BE
+AJAXENGG,S1_base_short,base 2d — rolling high
+AONESTEELS,S1_base_short,base 8d — rolling high
+APOLLOHOSP,S1_base_short,base 1d — rolling high
+ARABIAN,S0_series,ST
+ARCOTECH,S0_series,BE
+ATHERENERG,S1_red_close,-0.24% on the day
+BLSPOLY,S1_base_short,base 2d — rolling high
+CHEMCRUX,S1_off_high,closed 7.7% off day high
+DIACABS,S1_base_short,base 2d — rolling high
+DIVISLAB,S1_red_close,-0.50% on the day
+DSKULKARNI,S0_series,BE
+EASTSILK,S0_series,BE
+EICHERMOT,S1_red_close,-0.72% on the day
+ETERNAL,S1_base_short,base 2d — rolling high
+GLENMARK,S1_base_short,base 1d — rolling high
+HEALTHAXIS,S0_fund,ETF/index fund
+HEALTHIETF,S0_fund,ETF/index fund
+HEALTHY,S0_fund,ETF/index fund
+HLEGLAS,S1_off_high,closed 4.8% off day high
+INOXINDIA,S1_red_close,-1.73% on the day
+ISFT,S0_series,BE
+KARNIKA,S0_series,SM
+KKJEWELS,S0_series,ST
+KOPRAN,S1_base_short,base 8d — rolling high
+LAURUSLABS,S1_red_close,-0.67% on the day
+LIQUIDSHRI,S0_fund,ETF/index fund
+MANAKSTEEL,S1_red_close,-2.02% on the day
+MANKIND,S1_red_close,-0.36% on the day
+MARSONS,S1_red_close,-1.80% on the day
+MEGAFLEX,S0_series,ST
+MIIL,S1_red_close,-0.95% on the day
+MINDACORP,S1_base_short,base 1d — rolling high
+MOHEALTH,S0_fund,ETF/index fund
+MONIFTY100,S0_fund,ETF/index fund
+NINSYS,S0_series,BE
+PHARMABEES,S0_fund,ETF/index fund
+PHARMAIETF,S0_fund,ETF/index fund
+PPLPHARMA,S1_red_close,-1.01% on the day
+PVTBKGROWW,S0_fund,ETF/index fund
+RETAIL,S0_series,BE
+RKFORGE,S1_red_close,-1.38% on the day
+RUBICON,S1_base_short,base 1d — rolling high
+SBTAPES,S0_series,ST
+SETL,S1_red_close,-0.93% on the day
+SGLRES,S0_series,BE
+SHAILY,S1_off_high,closed 3.1% off day high
+SHALPAINTS,S1_base_short,base 1d — rolling high
+SHREEKARNI,S0_series,ST
+STYLEBAAZA,S1_red_close,-1.71% on the day
+SUNPHARMA,S1_base_short,base 1d — rolling high
+SYMBIOTEC,S1_base_short,base 2d — rolling high
+SYNCOMF,S1_off_high,closed 3.0% off day high
+THELEELA,S1_base_short,base 1d — rolling high
+USHAFIN,S0_series,ST
+VCL,S0_series,BE
+VERITASFIN,S1_off_high,closed 3.2% off day high
+VINYLINDIA,S1_base_short,base 1d — rolling high
+LICNETFGSC,S0_fund,ETF/index fund
+HEALTHX,S1_red_close,-0.93% on the day
+SINDHUTRAD,S1_off_high,closed 3.3% off day high
+PSUBANKADD,S0_fund,ETF/index fund
+MBAPL,S1_red_close,-0.44% on the day
+SRIKPRIND,S1_red_close,-0.49% on the day
+SURAJLTD,S1_red_close,+0.00% on the day
+JAYKAY,S1_off_high,closed 3.6% off day high
+INCRDFIN,S2_data,DATA UNAVAILABLE (1 bars)
+JAIBALAJI,S2_no_new_high,day high 64.80 < 52w high 88.50
+INCREDIBLE,S1_off_high,closed 3.3% off day high
+BLS,S2_no_new_high,day high 258.90 < 52w high 340.00
+INA,S2_data,DATA UNAVAILABLE (191 bars)
+WAKEFIT,S2_data,DATA UNAVAILABLE (246 bars)
+CRISIL,S2_no_new_high,day high 3973.80 < 52w high 4872.70
+JUNIPER,S2_no_new_high,day high 222.00 < 52w high 275.00
+GUJAPOLLO,S0_turnover,Rs 4.3 cr
+LANDMARK,S1_off_high,closed 3.7% off day high
+KJMCFIN,S2_data,DATA UNAVAILABLE (81 bars)
+ADDIND,S2_data,DATA UNAVAILABLE (81 bars)
+NIRAJISPAT,S0_turnover,Rs 0.1 cr
+MANAKSIA,S1_off_high,closed 3.6% off day high
+SVLL,S0_turnover,Rs 0.0 cr
+BANSWRAS,S1_off_high,closed 3.8% off day high
+SUYOG,S2_no_new_high,day high 574.90 < 52w high 921.15
+RPPINFRA,S0_turnover,Rs 0.5 cr
+HBPOR,S2_data,DATA UNAVAILABLE (81 bars)
+GRANDOAK,S2_data,DATA UNAVAILABLE (81 bars)
+AKI,S0_turnover,Rs 0.1 cr
+MINALIND,S2_data,DATA UNAVAILABLE (81 bars)
+TECILCHEM,S0_turnover,Rs 0.1 cr
+SUPTANERY,S2_data,DATA UNAVAILABLE (81 bars)
+HPL,S2_no_new_high,day high 321.50 < 52w high 416.50
+SHANTI,S0_turnover,Rs 0.0 cr
