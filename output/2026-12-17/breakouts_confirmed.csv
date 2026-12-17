@@ -1,0 +1,2 @@
+symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
+HUBTOWN,Hubtown Limited,CONFIRMED,275.16,258.56,11.5,2026-01-02,2.7,0.95,36.6,47.0,0.87,460.8,52w_high,False,False,True,3,

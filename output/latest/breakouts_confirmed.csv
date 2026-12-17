@@ -1,3 +1,2 @@
 symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
-BAJAJHCARE,Bajaj Healthcare Limited,CONFIRMED,486.55,420.0,11.7,2025-12-24,58.9,0.95,43.0,37.4,1.59,1117.1,52w_high+price_gainer,False,True,True,3,
-HLEGLAS,HLE Glascoat Limited,CONFIRMED,498.3,467.05,4.3,2026-08-07,4.8,0.86,32.9,37.4,2.29,54.0,52w_high,False,True,True,3,
+HUBTOWN,Hubtown Limited,CONFIRMED,275.16,258.56,11.5,2026-01-02,2.7,0.95,36.6,47.0,0.87,460.8,52w_high,False,False,True,3,

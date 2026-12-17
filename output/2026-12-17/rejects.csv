@@ -1,0 +1,101 @@
+symbol,stage,detail
+AEROPLANE,S1_base_short,base 6d — rolling high
+AETHER,S1_base_short,base 8d — rolling high
+AKUMS,S1_base_short,base 7d — rolling high
+APLLTD,S1_base_short,base 2d — rolling high
+APOLLOHOSP,S1_base_short,base 1d — rolling high
+ATHERENERG,S1_base_short,base 1d — rolling high
+BIRLALIQID,S0_fund,ETF/index fund
+BLSE,S1_base_short,base 1d — rolling high
+BLSPOLY,S1_base_short,base 1d — rolling high
+DATAPATTNS,S1_base_short,base 1d — rolling high
+DHOOTTRANS,S1_base_short,base 2d — rolling high
+EASTSILK,S0_series,BE
+FAZE3Q,S1_off_high,closed 6.7% off day high
+GLENMARK,S1_base_short,base 1d — rolling high
+GUJVICTORY,S1_base_short,base 3d — rolling high
+HALDER,S0_series,BE
+HEALTHAXIS,S0_fund,ETF/index fund
+HEALTHY,S0_fund,ETF/index fund
+HLEGLAS,S1_base_short,base 1d — rolling high
+INCRDFIN,S1_off_high,closed 11.0% off day high
+INDOMIM,S1_base_short,base 1d — rolling high
+INOXINDIA,S1_base_short,base 1d — rolling high
+JUBLPHARMA,S1_base_short,base 3d — rolling high
+KARNIKA,S0_series,SM
+KKJEWELS,S0_series,ST
+KOPRAN,S1_red_close,-1.50% on the day
+LALBABA,S1_off_high,closed 3.8% off day high
+LIQUIDSHRI,S0_fund,ETF/index fund
+MANAKCOAT,S1_base_short,base 2d — rolling high
+MARSONS,S1_off_high,closed 3.9% off day high
+MIIL,S1_base_short,base 1d — rolling high
+NAVINFLUOR,S1_base_short,base 2d — rolling high
+NINSYS,S0_series,BE
+ONELIFECAP,S0_series,BE
+PHARMAIETF,S0_fund,ETF/index fund
+POONAWALLA,S1_base_short,base 2d — rolling high
+QUICKHEAL,S1_base_short,base 1d — rolling high
+RATNAVEER,S1_red_close,-0.12% on the day
+RENTOMOJO,S1_off_high,closed 6.1% off day high
+RETAIL,S0_series,BE
+RUBICON,S1_base_short,base 1d — rolling high
+SAILIFE,S1_base_short,base 2d — rolling high
+SANATHAN,S1_red_close,-2.12% on the day
+SBTAPES,S0_series,ST
+SCPL,S1_base_short,base 9d — rolling high
+SETL,S1_base_short,base 1d — rolling high
+SGLRES,S0_series,BE
+SHADOWFAX,S1_base_short,base 2d — rolling high
+SHALPAINTS,S1_base_short,base 1d — rolling high
+SHREEKARNI,S0_series,ST
+SHUKRAMED,S1_base_short,base 3d — rolling high
+SPAL,S1_off_high,closed 5.0% off day high
+STYLEBAAZA,S1_red_close,-4.58% on the day
+SUDEEPPHRM,S1_off_high,closed 3.7% off day high
+SUNPHARMA,S1_red_close,-0.45% on the day
+SYNCOMF,S1_base_short,base 1d — rolling high
+THELEELA,S1_base_short,base 1d — rolling high
+UNITEDPOLY,S1_off_high,closed 6.9% off day high
+USHAFIN,S0_series,ST
+VCL,S0_series,BE
+VIJSOLX,S1_off_high,closed 9.7% off day high
+VINEETLAB,S1_off_high,closed 8.4% off day high
+ZETWERK,S1_off_high,closed 3.8% off day high
+ZYDUSLIFE,S1_base_short,base 2d — rolling high
+PVTBANK,S0_fund,ETF/index fund
+ORIENTELEC,S1_off_high,closed 6.2% off day high
+SBIPVTBNK,S0_fund,ETF/index fund
+GRINFRA,S1_red_close,-0.89% on the day
+POWERIETF,S0_fund,ETF/index fund
+NRAIL,S1_off_high,closed 6.6% off day high
+MITSU,S1_red_close,-2.79% on the day
+ITADD,S0_fund,ETF/index fund
+FARBEES,S0_fund,ETF/index fund
+BANK10ADD,S0_fund,ETF/index fund
+HRYNSHP,S1_red_close,-1.75% on the day
+ABSLBANETF,S0_fund,ETF/index fund
+KHAITANLTD,S1_off_high,closed 5.8% off day high
+GKB,S1_red_close,-1.89% on the day
+MADHUCON,S1_off_high,closed 6.8% off day high
+XPROINDIA,S1_off_high,closed 7.9% off day high
+RAYMONDLSL,S1_off_high,closed 4.2% off day high
+HIMATSEIDE,S1_off_high,closed 7.3% off day high
+FIBE,S2_data,DATA UNAVAILABLE (1 bars)
+MANAKSIA,S0_turnover,Rs 4.3 cr
+NGIL,S0_turnover,Rs 1.1 cr
+UNICHEMLAB,S2_no_new_high,day high 558.15 < 52w high 687.20
+AWHCL,S2_no_new_high,day high 361.95 < 52w high 605.00
+MICEL,S1_off_high,closed 3.6% off day high
+INDOBORAX,S2_no_new_high,day high 422.05 < 52w high 542.80
+CENTENKA,S1_off_high,closed 6.2% off day high
+KECL,S1_off_high,closed 4.0% off day high
+MANALIPETC,S2_no_new_high,day high 72.79 < 52w high 93.00
+EMIL,S1_off_high,closed 5.6% off day high
+MALLCOM,S0_turnover,Rs 3.1 cr
+GRANDOAK,S2_data,DATA UNAVAILABLE (83 bars)
+GLFL,S0_turnover,Rs 0.0 cr
+MANAKALUCO,S0_turnover,Rs 2.0 cr
+BLS,S2_no_new_high,day high 289.00 < 52w high 340.00
+SRD,S0_turnover,Rs 1.1 cr
+AKI,S0_turnover,Rs 0.1 cr
