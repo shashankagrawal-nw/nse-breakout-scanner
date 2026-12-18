@@ -1,0 +1,4 @@
+symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
+CIPLA,Cipla Limited,CONFIRMED,1589.5,1517.1,11.4,2026-01-06,2.0,0.94,13.1,24.3,0.34,1416.6,52w_high,True,False,True,4,
+ASTERDM,Aster DM Quality Care Limited,CONFIRMED,880.0,869.7,4.3,2026-08-10,2.7,0.8,17.6,28.4,1.7,468.5,52w_high,True,False,True,4,
+SOLARA,Solara Active Pharma Sciences Limited,CONFIRMED,796.55,749.15,3.1,2026-09-15,2.5,0.98,33.4,32.2,0.38,75.8,52w_high,True,False,True,3,
