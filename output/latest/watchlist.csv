@@ -1,3 +1,0 @@
-symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
-SHREEJISPG,Shreeji Shipping Global Limited,WATCH,958.3,929.7,0.6,2026-11-30,2.4,0.9,48.2,8.7,1.46,230.3,52w_high,True,False,True,2,
-UNIMECH,Unimech Aerospace and Manufacturing Limited,WATCH,2006.9,1937.8,1.2,2026-11-12,1.7,0.83,46.3,16.0,2.14,90.5,52w_high,True,False,True,2,
