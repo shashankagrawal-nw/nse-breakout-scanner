@@ -1,0 +1,92 @@
+symbol,stage,detail
+AAREYDRUGS,S1_red_close,-5.00% on the day
+ACUTAAS,S1_base_short,base 1d — rolling high
+ADD,S0_series,ST
+AKUMS,S1_base_short,base 1d — rolling high
+BELRISE,S1_red_close,-0.60% on the day
+BIRLALIQID,S0_fund,ETF/index fund
+CENTUM,S1_base_short,base 1d — rolling high
+COFORGE,S1_base_short,base 4d — rolling high
+CYIENT,S1_base_short,base 8d — rolling high
+DASRA,S0_series,ST
+DATAPATTNS,S1_base_short,base 1d — rolling high
+DEEP,S1_red_close,-1.01% on the day
+DHOOTTRANS,S1_red_close,-2.15% on the day
+DSKULKARNI,S0_series,BE
+ENGINERSIN,S1_base_short,base 1d — rolling high
+FIBE,S1_base_short,base 1d — rolling high
+GALAPREC,S1_red_close,-0.73% on the day
+GLENMARK,S1_base_short,base 1d — rolling high
+GLOBAL,S0_series,BE
+GRANDOAK,S1_base_short,base 1d — rolling high
+HALDYNGL,S1_off_high,closed 3.2% off day high
+INDGN,S1_red_close,-0.05% on the day
+ISFT,S0_series,BE
+IVALUE,S1_off_high,closed 7.5% off day high
+KEN,S0_series,SM
+KKJEWELS,S0_series,ST
+LAURUSLABS,S1_base_short,base 6d — rolling high
+LIQGRWBEES,S0_fund,ETF/index fund
+LIQUIDSHRI,S0_fund,ETF/index fund
+MAHESHWARI,S1_off_high,closed 3.2% off day high
+MANAKSIA,S1_red_close,-9.85% on the day
+MANAKSTEEL,S1_red_close,-5.00% on the day
+MASTER,S0_series,SM
+MIIL,S1_red_close,-3.52% on the day
+MMFL,S1_red_close,-4.36% on the day
+MOCAPITAL,S0_fund,ETF/index fund
+MOHEALTH,S0_fund,ETF/index fund
+MONOMARK,S0_series,BE
+NELCAST,S1_red_close,-0.40% on the day
+ONELIFECAP,S0_series,BE
+PARAS,S1_base_short,base 1d — rolling high
+ROSSTECH,S1_base_short,base 1d — rolling high
+SEDEMAC,S1_base_short,base 1d — rolling high
+SGRL,S1_base_short,base 1d — rolling high
+SHAILY,S1_red_close,-0.55% on the day
+SHALPAINTS,S1_red_close,-19.86% on the day
+SHREEKARNI,S0_series,ST
+SMT,S1_off_high,closed 3.6% off day high
+TONBO,S1_off_high,closed 7.9% off day high
+TRAVELPLUS,S1_red_close,-4.87% on the day
+USHAFIN,S0_series,ST
+WCART-RE,S0_series,ST
+WTICAB,S0_series,SM
+ZETWERK,S1_base_short,base 1d — rolling high
+KROSS,S1_off_high,closed 7.0% off day high
+ARIHANTCAP,S1_red_close,-19.71% on the day
+NEXT50ADD,S0_fund,ETF/index fund
+LICNETFN50,S0_fund,ETF/index fund
+VIPULLTD,S1_red_close,-0.40% on the day
+ELMDIV,S0_fund,ETF/index fund
+MONARCH,S1_red_close,-1.13% on the day
+THAKDEV,S1_red_close,+0.00% on the day
+PSUBANK,S0_fund,ETF/index fund
+SHALBY,S1_red_close,-2.50% on the day
+SUNLOC,S0_turnover,Rs 0.7 cr
+ARIHANTSUP,S1_off_high,closed 5.0% off day high
+TRUALT,S1_off_high,closed 4.0% off day high
+MASKINVEST,S1_off_high,closed 3.6% off day high
+INTEGRIS,S2_data,DATA UNAVAILABLE (1 bars)
+KOVAI,S2_data,DATA UNAVAILABLE (173 bars)
+TALBROAUTO,S2_no_new_high,day high 457.00 < 52w high 485.80
+LAXMIINDIA,S2_no_new_high,day high 92.99 < 52w high 143.00
+ORIENTTECH,S2_no_new_high,day high 190.00 < 52w high 464.00
+VIKRAN,S2_no_new_high,day high 48.96 < 52w high 110.36
+BHARATCOAL,S2_data,DATA UNAVAILABLE (228 bars)
+SECMARK,S0_turnover,Rs 0.4 cr
+SYRMA,S2_no_new_high,day high 1690.20 < 52w high 1822.60
+SAICAPI,S2_data,DATA UNAVAILABLE (86 bars)
+ACEINTEG,S0_turnover,Rs 0.0 cr
+SCI,S2_no_new_high,day high 236.98 < 52w high 368.75
+ZAGGLE,S2_no_new_high,day high 156.21 < 52w high 369.00
+INDOAMIN,S2_no_new_high,day high 110.20 < 52w high 168.00
+GODREJAGRO,S2_no_new_high,day high 601.35 < 52w high 698.40
+SJVN,S2_no_new_high,day high 63.82 < 52w high 88.80
+JSWHL,S2_no_new_high,day high 15145.00 < 52w high 22550.00
+IIRM,S2_data,DATA UNAVAILABLE (42 bars)
+AJAXENGG,S2_no_new_high,day high 717.25 < 52w high 718.00
+SECURKLOUD,S0_turnover,Rs 0.3 cr
+SUVIDHAA,S0_turnover,Rs 0.3 cr
+GOCOLORS,S2_no_new_high,day high 264.85 < 52w high 489.50
+AKSHARCHEM,S0_turnover,Rs 0.3 cr

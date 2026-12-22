@@ -1,2 +1,2 @@
 symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
-BELRISE,Belrise Industries Limited,CONFIRMED,275.04,255.35,4.3,2026-08-12,7.0,0.75,20.1,27.6,2.95,4384.8,52w_high+price_gainer+volume_gainer,False,True,True,4,
+HARSHA,Harsha Engineers International Limited,CONFIRMED,507.0,474.5,2.7,2026-10-01,35.4,0.96,20.8,18.3,0.59,634.0,52w_high+price_gainer+volume_gainer,False,True,True,3,
