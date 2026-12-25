@@ -7,12 +7,15 @@ AETHER,S1_base_short,base 3d — rolling high
 AJAXENGG,S1_base_short,base 1d — rolling high
 AKUMS,S1_red_close,-1.12% on the day
 APLLTD,S1_red_close,-2.33% on the day
+APPLCONTNR,S1_red_close,+0.00% on the day
 BELRISE,S1_base_short,base 1d — rolling high
 BIRLALIQID,S0_fund,ETF/index fund
-CARLINDIA,S1_red_close,-1.66% on the day
+CARLINDIA,S1_red_close,+0.00% on the day
 COHANCE,S1_red_close,-0.03% on the day
 CONS,S0_fund,ETF/index fund
+COREIN,S0_series,ST
 DATAPATTNS,S1_off_high,closed 3.1% off day high
+DEFENCBEES,S0_fund,ETF/index fund
 DSKULKARNI,S0_series,BE
 EIMCOELECO,S1_off_high,closed 3.7% off day high
 EMAPARTNER,S0_series,SM
@@ -49,7 +52,7 @@ SAICAPI,S1_base_short,base 1d — rolling high
 SAILIFE,S1_base_short,base 1d — rolling high
 SMT,S1_base_short,base 1d — rolling high
 SYMBIOTEC,S1_base_short,base 6d — rolling high
-UJINPHARMA,S1_off_high,closed 5.0% off day high
+UJINPHARMA,S1_red_close,+0.00% on the day
 WCART-RE,S0_series,ST
 ITBETA,S0_fund,ETF/index fund
 PANACEABIO,S1_off_high,closed 4.2% off day high
@@ -60,26 +63,25 @@ TPLPLASTEH,S1_off_high,closed 7.7% off day high
 EENERGY,S0_fund,ETF/index fund
 BAJAJST,S1_off_high,closed 6.4% off day high
 VASCONEQ,S1_off_high,closed 3.6% off day high
-APPLCONTNR,S2_data,DATA UNAVAILABLE (1 bars)
 TOTAL,S0_turnover,Rs 0.6 cr
 VEEFIN,S2_data,DATA UNAVAILABLE (31 bars)
-ZOTA,S0_turnover,Rs 4.6 cr
-KIOCL,S2_no_new_high,day high 319.90 < 52w high 442.00
-MMTC,S2_no_new_high,day high 51.05 < 52w high 78.35
-MUKANDLTD,S2_no_new_high,day high 132.00 < 52w high 190.70
-RML,S2_no_new_high,day high 1127.00 < 52w high 1440.00
-BONDADA,S2_data,DATA UNAVAILABLE (39 bars)
-REGAAL,S2_no_new_high,day high 101.25 < 52w high 111.50
+ZOTA,S0_turnover,Rs 4.7 cr
+KIOCL,S1_off_high,closed 10.4% off day high
+MUKANDLTD,S1_off_high,closed 10.8% off day high
+RML,S1_off_high,closed 6.3% off day high
+MMTC,S1_off_high,closed 6.5% off day high
 SUPREME,S0_turnover,Rs 0.7 cr
-GMDCLTD,S2_no_new_high,day high 452.50 < 52w high 771.90
-SINTERCOM,S0_turnover,Rs 1.3 cr
-WALCHANNAG,S2_no_new_high,day high 166.70 < 52w high 315.80
+BONDADA,S2_data,DATA UNAVAILABLE (39 bars)
+GMDCLTD,S1_off_high,closed 5.4% off day high
+SINTERCOM,S1_off_high,closed 4.6% off day high
+REGAAL,S1_off_high,closed 4.3% off day high
+WALCHANNAG,S1_off_high,closed 7.4% off day high
+WESTLIFE,S2_no_new_high,day high 575.85 < 52w high 723.60
 INNOVANA,S0_turnover,Rs 1.9 cr
-WESTLIFE,S2_no_new_high,day high 572.00 < 52w high 723.60
-WSTCSTPAPR,S2_no_new_high,day high 677.00 < 52w high 978.05
-SBGLP,S0_turnover,Rs 0.5 cr
-CLEAN,S2_no_new_high,day high 629.00 < 52w high 915.90
-MOL,S2_no_new_high,day high 49.94 < 52w high 68.80
+WSTCSTPAPR,S1_off_high,closed 5.5% off day high
+CLEAN,S1_off_high,closed 6.3% off day high
+SBGLP,S1_off_high,closed 7.4% off day high
+BFUTILITIE,S1_off_high,closed 7.1% off day high
 TRUALT,S2_no_new_high,day high 347.40 < 52w high 542.00
 KANORICHEM,S0_turnover,Rs 0.7 cr
 SWARA,S2_data,DATA UNAVAILABLE (1 bars)
@@ -88,3 +90,4 @@ BOHRAIND,S0_turnover,Rs 0.0 cr
 BBL,S2_no_new_high,day high 2865.00 < 52w high 3270.00
 CORDELIA,S2_data,DATA UNAVAILABLE (122 bars)
 RKEC,S0_turnover,Rs 0.6 cr
+NETWORK18,S2_no_new_high,day high 24.85 < 52w high 44.60
